@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rate Music</title> 
+    <link rel="stylesheet" href="main1.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Music Portal</h1>
+            <nav>
+                <a href="index.html">home</a>
+                <a href="playlist.html">your playlist and songs</a>
+                <a href="rate-music.html" class="active">rate music</a>
+                <a href="whats-new.html">whats new</a>
+                <input type="search" placeholder="search">
+            </nav>
+        </header>
+
+        <main>
+            <h2>Rate Music</h2>
+
+            <section style="width: 60%; float: left;">
+                <article style="margin-bottom: 10px;">
+                    <h3>rate</h3>
+                    <form id="rating-form">
+                        <input type="text" placeholder="Song Name" required><br>
+                        <input type="number" id="rating" min="1" max="5" placeholder="Rating (1-5)" required><br>
+                        <button type="submit">Submit</button>
+                    </form>
+                </article>
+                <article style="margin-bottom: 10px;"><h3>popular ratings</h3></article>
+                <article><h3>best rated music</h3></article>
+            </section>
+
+            <section style="width: 35%; float: right; min-height: 350px;">
+                <h3>your rates</h3>
+                <p>your calification.</p>
+                 <article style="min-height: 120px;">
+                     <img src="https://d2x3xhvgiqkx42.cloudfront.net/12345678-1234-1234-1234-1234567890ab/11e10e4f-b84d-4136-a5a9-6109fab0b7d7/2018/10/28/2bc1dcfb-85b8-409f-a630-b706fa40ef8d.png" alt="65% listening stat" style="width: 100%; height: 100px; object-fit: cover;">
+                    </article>
+            </section>
+        </main>
+
+        <footer>
+            <p>Music Portal &copy; 2025 | <a href="https://externo1.com">Enlace 1</a></p>
+        </footer>
+    </div>
+    
+</body>
+</html>
